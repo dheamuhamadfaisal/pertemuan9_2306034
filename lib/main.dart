@@ -1,3 +1,6 @@
+/// Implementation State Management Provider
+/// This application demonstrates state management using the Provider package.
+/// It consumes REST APIs for posts and photos with centralized state management.
 import 'package:flutter/material.dart';
 import 'package:pertemuan8_1/providers/post_provider.dart';
 import 'package:provider/provider.dart';

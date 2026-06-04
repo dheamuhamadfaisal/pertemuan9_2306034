@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:pertemuan8_1/providers/post_provider.dart';
 import 'package:provider/provider.dart';
 
+/// PostPage - UI Layer with Provider State Management
+/// Consumes PostProvider to display posts fetched from API.
+/// Uses Provider.read() and Consumer for state reactive updates.
 class PostPage extends StatefulWidget {
   @override
   State<PostPage> createState() => _PostPageState();

@@ -3,6 +3,9 @@ import 'package:pertemuan8_1/models/photo_model.dart';
 import 'package:pertemuan8_1/providers/photos_provider.dart';
 import 'package:provider/provider.dart';
 
+/// PhotoPage - UI Layer with Provider State Management
+/// Consumes PhotoProvider to display photos fetched from API.
+/// Uses Provider.read() and Consumer for state reactive updates.
 class PhotoPage extends StatefulWidget {
   const PhotoPage({super.key});
 
